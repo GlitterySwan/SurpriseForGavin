@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hmmm...?</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="png" href="loveletter.png">
+</head>
+
+<body>
+
+    <div class="title-container">
+        <h1>A Little Something Extra for You!</h1>
+    </div>
+
+    <header>
+        <!-- The h1 (title) is now directly inside the header -->
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+        <nav class="nav-links">
+            <ul>
+                <li><a href="home.html">Home</a></li> <!-- Updated link -->
+                <li><a href="flowers.html" target="_blank">Your Flowers</a></li>
+                <li><a href="audio.html">Our Song</a></li>
+                <li><a href="message.html">My Message</a></li>
+                <li><a href="gallery.html">Museum</a></li>
+                <li><a href="entertainment.html">Entertainment</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="content-section">
+            <h2>Want something to entertain you?</h2>
+            <p>Click now and find out!</p>
+            <button id="revealSurpriseBtn">Reveal My Surprise!</button>
+            <div class="surpriseContent" id="surpriseContent" style="display: none; margin-top: 30px;">
+                <h3>Heh 😏🫵🏻</h3>
+                <p>Here's something I've prepared for your entertainment baby🎥💖</p>
+
+                <!-- Embedded video (YouTube example) -->
+                <div
+                    style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 10px; margin-top: 20px;">
+                    <iframe src="https://www.youtube.com/embed/HPjB0_weI-U?si=E0Vj5qtOBDsG0vNU"
+                        title="Special Funny Video" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
+                    </iframe>
+                </div>
+
+                <p>Sorry baby I couldn't find your favourite episode from Dragon Ball Z <br>
+                    but here's my compensation, just to make you laugh and smile. 💜 </p>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy;2025 Gavin and Ivina</p>
+    </footer>
+
+    <script defer src="script.js"></script>
+</body>
+
+</html>

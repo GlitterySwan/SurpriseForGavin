@@ -1,0 +1,1307 @@
+/* Import Poppins font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+::-webkit-scrollbar {
+    width: 5px;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.2);
+    /* Transparent background */
+
+    border-radius: 10px;
+    box-shadow: inset 0 0 6px rgba(255, 255, 255, 0.3);
+}
+
+::-webkit-scrollbar-thumb {
+    background-image: -webkit-gradient(linear, left bottom, left top, color-stop(.5, #a520ca), color-stop(1, #09e4e4));
+    border-radius: 10px;
+}
+
+/* Make body take full height */
+html,
+body {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Main grows to push footer down */
+main {
+    flex: 1;
+}
+
+/* Footer always sticks to bottom */
+footer {
+    text-align: center;
+    padding: 10px;
+    background: #fce4ec;
+    color: #444;
+    margin-top: auto;
+    /* forces footer to bottom */
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffd1fd;
+    color: #333;
+    text-align: center;
+}
+
+/* Smooth fade transition */
+body {
+    opacity: 1;
+    transition: opacity 0.5s ease;
+}
+
+body.fade-out {
+    opacity: 0;
+}
+
+header {
+    background-color: #e0b0ff;
+    /* Light lavender/purple */
+    padding: 10px 25px;
+    /* Adjusted padding for the navigation area */
+    border-bottom: 2px solid #b39cd0;
+    /* A slightly darker shade for the border */
+    display: flex;
+    /* Enable flexbox for navigation */
+    justify-content: space-between;
+    /* Space out items (h1 and nav on desktop) */
+    align-items: center;
+    /* Vertically centers items */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    /* Subtle shadow for header */
+    position: sticky;
+    /* Keep header at top */
+    top: 0;
+    z-index: 999;
+    /* Ensure header is on top of other content */
+}
+
+/* Title styling within the header */
+header h1 {
+    margin: 0;
+    color: #4a2d73;
+    font-size: 2.2em;
+    /* Slightly larger for a standalone title */
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    flex-shrink: 0;
+    /* Prevent title from shrinking */
+}
+
+/* Desktop Navigation */
+.nav-links {
+    flex-grow: 1;
+    /* Allow navigation to take up available space */
+    text-align: center;
+    /* Center the navigation links on desktop */
+}
+
+.nav-links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    /* Display as a row */
+    align-items: center;
+    justify-content: center;
+    /* Center links within the navigation */
+}
+
+.nav-links li {
+    margin: 0 12px;
+    /* Add margin to both sides of each item for better spacing */
+}
+
+.nav-links li:last-child {
+    margin-right: 0;
+    /* No extra margin on the last item */
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #6a4f91;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 25px;
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+    white-space: nowrap;
+}
+
+.nav-links a:hover {
+    background-color: #a052ff;
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+#logoutButton {
+    color: rgb(200, 37, 34);
+}
+
+#logoutButton:hover {
+    color: white;
+}
+
+/* Mobile Hamburger Menu Styles */
+.menu-toggle {
+    display: none;
+    /* Hide by default on desktop */
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 20px;
+    cursor: pointer;
+    z-index: 1001;
+    /* Ensure toggle is above nav links */
+    /* margin-right: 20px; Removed, will be handled by flexbox */
+}
+
+.menu-toggle .bar {
+    width: 100%;
+    height: 3px;
+    background-color: #4a2d73;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+/* Animation for the hamburger icon when active */
+.menu-toggle.is-active .bar:nth-child(2) {
+    opacity: 0;
+}
+
+.menu-toggle.is-active .bar:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+}
+
+.menu-toggle.is-active .bar:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+}
+
+
+/* Main content styling (remains mostly the same, minor tweaks) */
+main {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.hero {
+    background-color: #ffffff;
+    padding: 50px;
+    margin: 30px auto;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+    max-width: 900px;
+}
+
+.hero h2 {
+    color: #e6adec;
+    font-weight: 700;
+    font-size: 2.2em;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 1.1em;
+    line-height: 1.8;
+    color: #666;
+}
+
+.content-section {
+    background-color: #ffffff;
+    padding: 40px;
+    margin: 25px auto;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    max-width: 900px;
+    text-align: center;
+}
+
+.content-section h2 {
+    color: #e6adec;
+    margin-bottom: 25px;
+    font-weight: 700;
+    font-size: 1.8em;
+}
+
+.content-section p {
+    line-height: 1.7;
+    margin-bottom: 15px;
+    color: #555;
+    font-size: 1.05em;
+}
+
+/*.content-section audio {
+    width: 90%;
+    max-width: 450px;
+    margin-top: 25px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}*/
+
+.signature {
+    font-style: italic;
+    font-weight: 600;
+    margin-top: 35px;
+    color: #4a2d73;
+    font-size: 1.15em;
+}
+
+.flower-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 35px;
+}
+
+.flower-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.label {
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #4a2d73;
+    font-size: 1.1em;
+}
+
+.flower-img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 3px solid #e6adec;
+}
+
+.flower-video {
+    width: 100%;
+    /* Full width of container */
+    max-width: 600px;
+    /* Prevent it from being too large on big screens */
+    height: auto;
+    /* Maintain aspect ratio */
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    border: 3px solid #e6adec;
+    display: block;
+    margin: 0 auto;
+    /* Center the video */
+}
+
+.flower-img:hover {
+    transform: scale(1.08) rotate(2deg);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+#revealSurpriseBtn {
+    background-color: #e6adec;
+    color: #4a2d73;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 30px;
+    font-size: 1.2em;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    margin-top: 30px;
+    letter-spacing: 0.5px;
+}
+
+#revealSurpriseBtn:hover {
+    background-color: #b39cd0;
+    color: #fff;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+#revealSurpriseBtn:active {
+    transform: scale(0.95);
+}
+
+#surpriseContent {
+    background-color: #fefefe;
+    border: 1px dashed #e6adec;
+    padding: 30px;
+    border-radius: 10px;
+    margin-top: 30px;
+}
+
+#surpriseContent h3 {
+    color: #4a2d73;
+    font-size: 1.5em;
+    margin-bottom: 15px;
+}
+
+#surpriseContent p {
+    font-size: 1.1em;
+    color: #666;
+}
+
+#surpriseContent img {
+    max-width: 95%;
+    height: auto;
+    border-radius: 15px;
+    margin-top: 25px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    border: 2px solid #e6adec;
+}
+
+footer {
+    background-color: #e0b0ff;
+    padding: 20px 0;
+    margin-top: 40px;
+    border-top: 2px solid #b39cd0;
+    color: #4a2d73;
+    font-size: 0.95em;
+    font-weight: 500;
+}
+
+/* Desktop / Default Login Background */
+.login-page-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    /*background-image: url('Jett_Spin.gif');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;*/
+    background: linear-gradient(135deg, #fce4ec 0%, #e0b0ff 100%);
+}
+
+.login-container {
+    background: rgba(255, 255, 255, 0.2);
+    /* Transparent background */
+    backdrop-filter: blur(5px) saturate(200%);
+    /* Glass blur */
+    -webkit-backdrop-filter: blur(5px) saturate(150%);
+    /* Safari support */
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    width: 100%;
+    max-width: 400px;
+    animation: fadeIn 0.8s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.login-container h2 {
+    color: #4a2d73;
+    margin-bottom: 30px;
+    font-size: 2em;
+    font-weight: 700;
+}
+
+.input-group {
+    margin-bottom: 25px;
+    text-align: left;
+    position: relative;
+    /* ADDED: For positioning the toggle button */
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #6a4f91;
+    font-weight: 600;
+    font-size: 0.95em;
+}
+
+.input-group input[type="text"],
+.input-group input[type="password"] {
+    background: rgba(255, 255, 255, 0.2);
+    /* Transparent background */
+    backdrop-filter: blur(5px) saturate(200%);
+    /* Glass blur */
+    -webkit-backdrop-filter: blur(5px) saturate(150%);
+    /* Safari support */
+    width: calc(100% - 20px);
+    /* Adjust for padding */
+    padding: 12px 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1em;
+    color: #000000;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.input-group input[type="text"]:focus,
+.input-group input[type="password"]:focus {
+    border-color: #e6adec;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(230, 173, 236, 0.3);
+}
+
+.input-group input[type="text"]::placeholder,
+.input-group input[type="password"]::placeholder {
+    color: rgba(74, 45, 115, 0.7);
+}
+
+/* ADDED: Styles for the password toggle button */
+.password-toggle {
+    position: absolute;
+    right: 10px;
+    /* Adjust as needed */
+    top: 50%;
+    /* Center vertically with the input */
+    transform: translateY(20%);
+    /* Adjust for label and input height */
+    cursor: pointer;
+    color: #6a4f91;
+    font-size: 0.9em;
+    font-weight: 600;
+    user-select: none;
+    /* Prevent text selection */
+    z-index: 10;
+    /* Ensure it's above the input */
+}
+
+/* You might want an icon instead of text for the toggle */
+.password-toggle::before {
+    content: 'Show';
+    /* Default text */
+}
+
+.password-toggle.active::before {
+    content: 'Hide';
+    /* Text when active */
+}
+
+
+.login-container button[type="submit"] {
+    background-color: #e6adec;
+    color: #4a2d73;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 30px;
+    font-size: 1.1em;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    margin-top: 15px;
+    letter-spacing: 0.5px;
+    width: 100%;
+}
+
+.login-container button[type="submit"]:hover {
+    background-color: #fe6ee3;
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.error-message {
+    color: #b20601;
+    margin-top: 20px;
+    font-size: 0.9em;
+    display: none;
+    /* Hidden by default */
+}
+
+/* Ensure the title is always visible on the login page, but hidden from header */
+.login-page-body .title-container,
+.login-page-body header {
+    display: none;
+}
+
+.developer {
+    color: purple;
+    font-size: smaller;
+}
+
+#lyricsContainer {
+    max-width: 600px;
+    margin: 20px auto;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;
+    line-height: 2;
+    height: 40vh;
+    overflow-y: scroll;
+    scrollbar-width: none;
+    white-space: normal;
+    word-break: break-word;
+}
+
+#lyricsContainer p {
+    opacity: 0.5;
+    transition: opacity 0.3s, transform 0.3s;
+}
+
+#lyricsContainer p.active {
+    opacity: 1;
+    font-weight: bold;
+    color: #ff4081;
+    transform: scale(1.05);
+}
+
+/*Audio Start*/
+.content-section audio {
+    width: 100%;
+    /* take up full width of container */
+    max-width: 100%;
+    /* prevent overflow */
+    display: block;
+    /* avoids inline spacing issues */
+    margin: 0 auto;
+    /* centers it nicely */
+}
+
+/*Heading Transform*/
+h1 {
+    text-transform: uppercase;
+    color:#fff;
+    -webkit-text-stroke: 1px #494949;
+    
+}
+
+/* Shake animation */
+@keyframes shake {
+    0% {
+        transform: translateX(0);
+    }
+
+    20% {
+        transform: translateX(-5px);
+    }
+
+    40% {
+        transform: translateX(5px);
+    }
+
+    60% {
+        transform: translateX(-5px);
+    }
+
+    80% {
+        transform: translateX(5px);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+.loginHeading.error {
+    color: #e63946;
+    /* red */
+    animation: shake 0.4s ease;
+}
+
+/* Fullscreen modal background */
+.modal {
+    display: none;
+    /* Hidden by default */
+    position: fixed;
+    z-index: 1000;
+    padding-top: 60px;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.9);
+}
+
+/* Fullscreen image */
+.modal-content {
+    margin: auto;
+    display: block;
+    max-width: 90%;
+    max-height: 80%;
+    border-radius: 10px;
+    animation: zoomIn 0.3s ease;
+}
+
+/* Caption text */
+#caption {
+    margin: 15px auto;
+    text-align: center;
+    color: #f1f1f1;
+    font-size: 18px;
+}
+
+/* Close button */
+.close {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: #f1f1f1;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.close:hover {
+    color: #e6adec;
+}
+
+/* Arrows */
+.prev,
+.next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    padding: 10px;
+    color: #f1f1f1;
+    font-weight: bold;
+    font-size: 40px;
+    transition: 0.3s;
+    user-select: none;
+    border-radius: 5px;
+}
+
+/* Position arrows */
+.prev {
+    left: 20px;
+    transform: translateY(-50%);
+}
+
+.next {
+    right: 20px;
+    transform: translateY(-50%);
+}
+
+.prev:hover,
+.next:hover {
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+/*Modal end*/
+
+/* Love Counter Start */
+
+#loveCounterWrapper {
+    border: rgb(244, 31, 169) ridge 5px;
+    border-radius: 20px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+#toggleView {
+    background: #ff66b2;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+#toggleView:hover {
+    background: #ff3385;
+}
+
+#toggleView:active {
+    transform: scale(0.95);
+}
+
+.clock-view {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    font-family: 'Courier New', monospace;
+}
+
+.time-part {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.time-part span {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #ff66b2;
+}
+
+.time-part label {
+    font-size: 0.9rem;
+    color: #bd42ff;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.separator {
+    margin-bottom: 35px;
+    font-size: 2rem;
+    font-weight: bold;
+    color: #ff99cc;
+}
+
+/* Hidden state */
+.hidden {
+    display: none;
+}
+
+#sentenceView {
+    font-size: 1rem;
+    color: #ff4081;
+    font-weight: 600;
+    margin-top: 15px;
+}
+
+/*Love Counter End*/
+
+
+
+/* Zoom animation */
+@keyframes zoomIn {
+    from {
+        transform: scale(0.7);
+    }
+
+    to {
+        transform: scale(1);
+    }
+}
+
+.con-sec {
+    --borderWidth: 5px;
+    position: relative;
+    border-radius: var(--borderWidth);
+    text-align: justify;
+}
+
+.con-sec:after {
+    content: '';
+    position: absolute;
+    top: calc(-1 * var(--borderWidth));
+    left: calc(-1 * var(--borderWidth));
+    height: calc(100% + var(--borderWidth) * 2);
+    width: calc(100% + var(--borderWidth) * 2);
+    background: linear-gradient(60deg, #f79533, #f37055, #ef4e7b, #a166ab, #5073b8, #1098ad, #07b39b, #6fba82);
+    border-radius: calc(2 * var(--borderWidth));
+    z-index: -1;
+    animation: animatedgradient 3s ease alternate infinite;
+    background-size: 300% 300%;
+}
+
+
+@keyframes animatedgradient {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* CAROUSEL */
+
+/* Toggle button */
+.toggle-container {
+    text-align: center;
+    margin: 20px 0;
+}
+
+#toggleMode {
+    background: #ff66b2;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s, transform 0.1s;
+}
+
+/* Hover effect */
+#toggleMode:hover {
+    background: #ff3385;
+}
+
+/* Pressed-down effect */
+#toggleMode:active {
+    transform: scale(0.95);
+}
+
+/* Hide sections */
+.hidden {
+    display: none;
+}
+
+
+/* Responsive adjustments for Mobile Navigation */
+@media (max-width: 768px) {
+
+    /* Header layout for mobile */
+    header {
+        justify-content: space-between;
+        padding: 10px 15px;
+    }
+
+    header h1 {
+        font-size: 1.8em;
+        margin-right: auto;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    /* 🔥 Overlay menu instead of dropdown */
+    .nav-links {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 75%;
+        height: 100vh;
+        background-color: #e0b0ff;
+        border-right: 3px solid #b39cd0;
+        box-shadow: 4px 0 20px rgba(0, 0, 0, 0.15);
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        /* 🔥 allows pushing logout to bottom */
+        padding: 80px 0 20px 0;
+        transition: right 0.4s ease-in-out;
+        z-index: 1000;
+    }
+
+    .nav-links.active {
+        right: 0;
+    }
+
+    .nav-links ul {
+        flex-direction: column;
+        width: 100%;
+        padding: 0;
+    }
+
+    .nav-links li {
+        width: 100%;
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 18px 30px;
+        font-size: 1.1em;
+        color: #4a2d73;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+        transition: background 0.3s, transform 0.2s;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+        /* 🔹 divider line */
+    }
+
+    .nav-links li:last-child a {
+        border-bottom: none;
+        /* remove last divider */
+    }
+
+    .nav-links a:hover,
+    .nav-links a:active {
+        background: #a052ff;
+        color: white;
+        transform: translateX(8px);
+        border-radius: 0 30px 30px 0;
+    }
+
+    /* General mobile adjustments */
+    .hero,
+    .content-section {
+        padding: 25px;
+        margin: 15px auto;
+    }
+
+    .hero h2 {
+        font-size: 1.8em;
+    }
+
+    .content-section h2 {
+        font-size: 1.5em;
+    }
+
+    .flower-img {
+        width: 140px;
+        height: 140px;
+        border-radius: 10px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    #revealSurpriseBtn {
+        padding: 10px 20px;
+        font-size: 1em;
+    }
+
+    /* Login Page Specific Styles */
+    .login-page-body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        background-image: url('Jett_Val.jpg');
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        /*background: linear-gradient(135deg, #fce4ec 0%, #e0b0ff 100%);*/
+    }
+
+    .login-container h2 {
+        color: #def7ff;
+        margin-bottom: 30px;
+        font-size: 2em;
+        font-weight: 700;
+    }
+
+    .login-container {
+        width: 75%;
+        height: auto;
+    }
+
+    .password-toggle {
+        color: #def7ff;
+    }
+
+    .login-container button[type="submit"] {
+        background-color: #1ed6ff;
+        color: #253fff;
+        padding: 15px 30px;
+        border: none;
+        border-radius: 30px;
+        font-size: 1.1em;
+        font-weight: 700;
+        cursor: pointer;
+        transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+        margin-top: 15px;
+        letter-spacing: 0.5px;
+        width: 100%;
+    }
+
+    .login-container button[type="submit"]:hover {
+        background-color: #0963ff;
+        color: #def7ff;
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    }
+
+    .login-container button[type="submit"]:active {
+        transform: scale(0.95);
+    }
+
+    .input-group {
+        margin-bottom: 25px;
+        text-align: left;
+        position: relative;
+        /* ADDED: For positioning the toggle button */
+    }
+
+    .input-group label {
+        display: block;
+        margin-bottom: 8px;
+        color: #def7ff;
+        font-weight: 600;
+        font-size: 0.95em;
+    }
+
+    .input-group input[type="text"],
+    .input-group input[type="password"] {
+        background: rgba(255, 255, 255, 0.2);
+        /* Transparent background */
+        backdrop-filter: blur(5px) saturate(10%);
+        /* Glass blur */
+        -webkit-backdrop-filter: blur(5px) saturate(10%);
+        /* Safari support */
+        width: calc(100% - 20px);
+        /* Adjust for padding */
+        padding: 12px 10px;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        font-size: 1em;
+        color: #021e4e;
+        transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .input-group input[type="text"]:focus,
+    .input-group input[type="password"]:focus {
+        border-color: #0963ff;
+        outline: none;
+        box-shadow: 0 0 0 3px rgba(230, 173, 236, 0.3);
+    }
+
+    .developer {
+        color: #def7ff;
+    }
+
+    .content-section h2 {
+        font-size: 1.3em;
+        /* smaller heading */
+        margin-bottom: 10px;
+    }
+
+    .content-section p {
+        font-size: 0.95em;
+        /* smaller body text */
+        line-height: 1.5;
+    }
+
+    #surpriseContent h3 {
+        font-size: 1.2em;
+        /* balance with smaller screen */
+    }
+
+    #surpriseContent {
+        margin-top: 15px;
+        padding: 15px;
+    }
+
+    .clock-view {
+        flex-wrap: wrap;
+        /* numbers wrap to new line if needed */
+        gap: 10px;
+    }
+
+    .time-part span {
+        font-size: 2rem;
+        /* slightly smaller numbers */
+    }
+
+    .time-part label {
+        font-size: 0.8rem;
+    }
+
+    .separator {
+        font-size: 1.5rem;
+        margin-bottom: 35px;
+    }
+
+    #toggleView {
+        padding: 6px 12px;
+        font-size: 0.9rem;
+    }
+
+    #sentenceView {
+        font-size: 0.9rem;
+    }
+
+
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 1.6em;
+    }
+
+    .hero,
+    .content-section {
+        padding: 15px;
+    }
+
+    .hero h2 {
+        font-size: 1.6em;
+    }
+
+    .content-section h2 {
+        font-size: 1.1em;
+    }
+
+    .content-section h3 {
+        font-size: 1em;
+    }
+
+    .flower-gallery {
+        gap: 15px;
+    }
+
+    .flower-item {
+        flex: 0 0 calc(50% - 10px);
+        /* 2 per row with gap */
+        margin-bottom: 15px;
+    }
+
+    .flower-img {
+        width: 100%;
+        height: 100%;
+        /* maintain aspect ratio */
+    }
+
+    /*.flower-img {
+        width: 100px;
+        height: 100px;
+    }*/
+
+    .content-section p {
+        font-size: 0.85em;
+    }
+
+    #surpriseContent p {
+        font-size: 0.85em;
+    }
+
+    #surpriseContent h3 {
+        font-size: 1em;
+    }
+
+    .clock-view {
+        flex-wrap: wrap;
+        /* stay horizontal but allow wrapping */
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .time-part span {
+        font-size: 1.6rem;
+    }
+
+    .time-part label {
+        font-size: 0.7rem;
+    }
+
+    .separator {
+        font-size: 1.2rem;
+        margin-bottom: 35px;
+    }
+
+}
+
+
+/* ===== Logout Modal ===== */
+.logout-modal {
+    display: none;
+    /* Hidden by default */
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    justify-content: center;
+    align-items: center;
+}
+
+.logout-modal-content {
+    background: #fff;
+    padding: 20px 30px;
+    border-radius: 12px;
+    text-align: center;
+    max-width: 300px;
+    width: 80%;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.3);
+    animation: fadeIn 0.3s ease;
+}
+
+.logout-buttons {
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+}
+
+.logout-buttons button {
+    padding: 10px 50px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+#confirmLogout {
+    background: #04c55e;
+    color: #fff;
+}
+
+#confirmLogout:hover {
+    background: transparent;
+    border: 1px solid black;
+    color: #000000;
+}
+
+#cancelLogout {
+    background: #ccc;
+}
+
+#cancelLogout:hover {
+    /*background: #aaa;*/
+    background: transparent;
+    border: 1px solid black;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.word {
+    opacity: 0;
+    display: inline-block;
+    transition: opacity 0.6s ease;
+}
+
+.word.visible {
+    opacity: 1;
+}
+
+#skipBtn {
+    bottom: 20px;
+    right: 20px;
+    padding: 14px 30px;
+    background: #ff66b2;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 1em;
+    z-index: 1000;
+    /* Ensure it's above other content */
+    transition: background-color 0.3s ease;
+}
+
+#skipBtn:hover {
+    background: #ff3385;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+#skipBtn:active {
+    transform: scale(0.95);
+}
+
+.highlight-days {
+   /* color: #d569ff;*/
+    color: #8801be;
+    font-weight: bold;
+}

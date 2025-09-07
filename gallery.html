@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="gallery.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="png" href="loveletter.png">
+
+  <!-- Swiper CSS for Carousel -->
+  <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+</head>
+
+<body>
+
+  <div class="title-container">
+    <h1>Highlights</h1>
+  </div>
+
+  <header>
+    <div class="menu-toggle" id="mobile-menu">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </div>
+    <nav class="nav-links">
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="flowers.html" target="_blank">Your Flowers</a></li>
+        <li><a href="audio.html">Our Song</a></li>
+        <li><a href="message.html">My Message</a></li>
+        <li><a href="gallery.html">Museum</a></li>
+        <li><a href="entertainment.html">Entertainment</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="content-section">
+      <h2>These are our key moments of being together</h2>
+      <p>And some significant pictures of us</p>
+
+      <!-- 🔘 Toggle Button -->
+      <div class="toggle-container">
+        <button id="toggleMode">Switch to Carousel Mode</button>
+      </div>
+
+      <!-- 🖼️ Gallery Mode -->
+      <div id="galleryMode" class="flower-gallery">
+        <div class="flower-item">
+          <p class="label">First VC</p><img src="First VC.png" alt="First VC" class="flower-img">
+        </div>
+        <div class="flower-item">
+          <p class="label">Playing Together</p><img src="Valo.jpg" alt="Playing Together" class="flower-img">
+        </div>
+        <div class="flower-item">
+          <p class="label">Tiktok Streak</p><img src="Tiktok Streak.png" alt="Tiktok Streak" class="flower-img">
+        </div>
+        <div class="flower-item">
+          <p class="label">Chibi VinVin</p><img src="Chibi VinVin.png" alt="Chibi VinVin" class="flower-img">
+        </div>
+        <div class="flower-item">
+          <p class="label">Photobooth 1</p><img src="Photobooth 1.png" alt="Photobooth 1 (Roblox Edition)"
+            class="flower-img">
+        </div>
+        <div class="flower-item">
+          <p class="label">Photobooth 2</p><img src="Photobooth 2.png" alt="Photobooth 2 (Roblox Edition)"
+            class="flower-img">
+        </div>
+        <div class="flower-item">
+          <p class="label">I</p><img src="I.jpg" alt="I" class="flower-img">
+        </div>
+        <div class="flower-item">
+          <p class="label">Love</p><img src="loveee.png" alt="Love" class="flower-img">
+        </div>
+        <div class="flower-item">
+          <p class="label">You</p><img src="You.jpg" alt="You" class="flower-img">
+        </div>
+      </div>
+
+      <!-- 🎠 Carousel Mode -->
+      <div id="carouselMode" class="hidden">
+        <div class="swiper mySwiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <img src="First VC.png" alt="First VC">
+              <p class="label">First VC</p>
+            </div>
+            <div class="swiper-slide">
+              <img src="Valo.jpg" alt="Playing Together">
+              <p class="label">Playing Together</p>
+            </div>
+            <div class="swiper-slide">
+              <img src="Tiktok Streak.png" alt="Tiktok Streak">
+              <p class="label">Tiktok Streak</p>
+            </div>
+            <div class="swiper-slide">
+              <img src="Chibi VinVin.png" alt="Chibi VinVin">
+              <p class="label">Chibi VinVin</p>
+            </div>
+            <div class="swiper-slide">
+              <img src="Photobooth 1.png" alt="Photobooth 1">
+              <p class="label">Photobooth 1</p>
+            </div>
+            <div class="swiper-slide">
+              <img src="Photobooth 2.png" alt="Photobooth 2">
+              <p class="label">Photobooth 2</p>
+            </div>
+            <div class="swiper-slide">
+              <img src="I.jpg" alt="I">
+              <p class="label">I</p>
+            </div>
+            <div class="swiper-slide">
+              <img src="loveee.png" alt="Love">
+              <p class="label">Love</p>
+            </div>
+            <div class="swiper-slide">
+              <img src="You.jpg" alt="You">
+              <p class="label">You</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Fullscreen Image Modal (for Gallery Mode) -->
+  <div id="imageModal" class="modal">
+    <span class="close">&times;</span>
+    <span class="prev">&#10094;</span>
+    <span class="next">&#10095;</span>
+    <img class="modal-content" id="modalImg">
+    <div id="caption"></div>
+  </div>
+
+  <footer>
+    <p>&copy;2025 Gavin and Ivina</p>
+  </footer>
+
+  <!-- Swiper JS -->
+  <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+  <script defer src="gallery.js"></script>
+  <script defer src="script.js"></script>
+</body>
+
+</html>

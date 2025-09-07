@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Four Months!</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="png" href="loveletter.png">
+</head>
+
+<body>
+    <div class="title-container">
+        <h1>Happy Fourth Monthsarry To Us!</h1>
+    </div>
+
+    <header>
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+
+        </div>
+        <nav class="nav-links" id="navLinks">
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="flowers.html" target="_blank">Your Flowers</a></li>
+                <li><a href="audio.html">Our Song</a></li>
+                <li><a href="message.html">My Message</a></li>
+                <li><a href="gallery.html">Museum</a></li>
+                <li><a href="entertainment.html">Entertainment</a></li>
+                <li id="logoutButtonContainer" style="display:none;"><a href="#" id="logoutButton">Logout</a></li>
+                <!-- Logout Button -->
+            </ul>
+        </nav>
+    </header>
+
+
+    <main>
+        <section class="hero">
+            <h2>Welcome To My Surprise For Our Special Day!</h2>
+            <p>Four months of laughter, love, and wonderful memories. Here's to many more!</p>
+            <p>Explore the pages to find little tokens of our love.</p>
+
+            <div class="flower-gallery">
+                <video class="flower-video" controls loop>
+                    <source src="Butterfly.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+
+            <div id="loveCounterWrapper">
+                <h3>Love Counter</h3>
+
+                <!-- Digital clock style -->
+                <div id="loveCounter" class="clock-view">
+                    <div class="time-part">
+                        <span id="days">000</span>
+                        <label>Days</label>
+                    </div>
+                    <div class="separator">:</div>
+                    <div class="time-part">
+                        <span id="hours">00</span>
+                        <label>Hours</label>
+                    </div>
+                    <div class="separator">:</div>
+                    <div class="time-part">
+                        <span id="minutes">00</span>
+                        <label>Minutes</label>
+                    </div>
+                    <div class="separator">:</div>
+                    <div class="time-part">
+                        <span id="seconds">00</span>
+                        <label>Seconds</label>
+                    </div>
+                </div>
+
+                <!-- Sentence style -->
+                <h2 id="sentenceView" class="hidden"></h2>
+
+                <!-- Toggle button -->
+                <button id="toggleView">Switch to Analog</button>
+            </div>
+
+
+
+    </main>
+
+    <!-- Logout Confirmation Modal -->
+    <div id="logoutModal" class="logout-modal">
+        <div class="logout-modal-content">
+            <p>Are you sure you want to logout?</p>
+            <div class="logout-buttons">
+                <button id="confirmLogout">Yes</button>
+                <button id="cancelLogout">No</button>
+            </div>
+        </div>
+    </div>
+
+
+
+    <footer>
+        <p>&copy;2025 Gavin and Ivina</p>
+    </footer>
+
+    <script defer src="script.js"></script>
+</body>
+
+</html>

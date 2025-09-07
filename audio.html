@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Song</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="png" href="loveletter.png">
+</head>
+
+<body>
+  <div class="title-container">
+    <h1>The Only Exception</h1>
+  </div>
+
+  <header>
+    <div class="menu-toggle" id="mobile-menu"><span class="bar"></span><span class="bar"></span><span
+        class="bar"></span></div>
+    <nav class="nav-links">
+      <ul>
+        <li><a href="home.html">Home</a></li> <!-- Updated link -->
+        <li><a href="flowers.html" target="_blank">Your Flowers</a></li>
+        <li><a href="audio.html">Our Song</a></li>
+        <li><a href="message.html">My Message</a></li>
+        <li><a href="gallery.html">Museum</a></li>
+        <li><a href="entertainment.html">Entertainment</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="content-section">
+      <h2>You always say this is your favorite song whenever I sing it.</h2>
+      <p>I can't count how many times you've told me that you love this song
+        because it reminded you of the very first time I sang a song for you.
+      </p>
+
+      <audio id="song" controls>
+        <source src="The Only Exception.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+      </audio>
+
+      <div id="lyricsContainer"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy;2025 Gavin and Ivina</p>
+  </footer>
+
+  <script defer src="script.js"></script>
+</body>
+
+</html>

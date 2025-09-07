@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loading Surprise...</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="png" href="loveletter.png">
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #ffdee9;
+      background: linear-gradient(135deg, #fdedf2 0%, #e69cff 100%);
+      font-family: 'Poppins', sans-serif;
+      color: #333;
+      flex-direction: column;
+      text-align: center;
+    }
+
+    .splash-message {
+      font-size: 24px;
+      font-weight: bold;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    .heart {
+      font-size: 50px;
+      animation: pulse 1s infinite;
+      margin-top: 20px;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes pulse {
+
+      0%,
+      100% {
+        transform: scale(1);
+        color: #ff4081;
+      }
+
+      50% {
+        transform: scale(1.2);
+        color: #e91e63;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="splash-message">Loading something special for you...</div>
+  <div class="heart">❤️</div>
+
+  <script>
+    // Redirect after 3 seconds
+    setTimeout(() => {
+      window.location.href = "home.html";
+    }, 3000);
+  </script>
+</body>
+
+</html>
